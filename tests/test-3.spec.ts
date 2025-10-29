@@ -1,0 +1,46 @@
+/* import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://demo.nopcommerce.com/');
+  await page.getByRole('link', { name: 'Register' }).click();
+  await page.getByRole('link', { name: 'Register' }).click();
+  await page.getByRole('radio', { name: 'Male', exact: true }).check();
+  await page.getByRole('textbox', { name: 'First name:' }).click();
+  await page.getByRole('textbox', { name: 'First name:' }).fill('fdvfdvfdvfdv');
+  await page.getByRole('textbox', { name: 'Last name:' }).click();
+  await page.getByRole('textbox', { name: 'Last name:' }).fill('fdvfdvsdv');
+  await page.getByRole('textbox', { name: 'Email:' }).click();
+  await page.getByRole('textbox', { name: 'Email:' }).fill('sdvsdv@fbvdfb.com');
+  await page.locator('form').filter({ hasText: 'Your Personal DetailsGender:' }).click();
+  await page.getByRole('textbox', { name: 'Company name:' }).click();
+  await page.getByRole('textbox', { name: 'Company name:' }).fill('dfbfdb');
+  await page.getByRole('textbox', { name: 'Password:', exact: true }).click();
+  await page.getByRole('textbox', { name: 'Password:', exact: true }).fill('@Bashan567');
+  await page.getByRole('textbox', { name: 'Password:', exact: true }).press('Tab');
+  await page.getByRole('textbox', { name: 'Confirm password:' }).fill('@Bashan567');
+  await page.getByRole('button', { name: 'Register' }).click();
+  await page.getByRole('link', { name: 'Continue' }).click();
+  await page.getByRole('link', { name: 'Desktops' }).click();
+  await page.getByRole('button', { name: 'Add to cart' }).nth(1).click();
+  await page.getByRole('button', { name: 'Add to cart' }).nth(2).click();
+  await page.getByRole('link', { name: 'Shopping cart (2)' }).click();
+  await page.getByRole('button', { name: 'Checkout' }).click();
+  await page.getByRole('button', { name: 'Close' }).click();
+  await page.getByRole('checkbox', { name: 'I agree with the terms of' }).check();
+  await page.getByRole('button', { name: 'Checkout' }).click();
+  await page.getByLabel('Country:').selectOption('3');
+  await page.getByRole('textbox', { name: 'City:' }).click();
+  await page.getByRole('textbox', { name: 'City:' }).fill('sdfsdfs');
+  await page.getByRole('textbox', { name: 'Address 1:' }).click();
+  await page.getByRole('textbox', { name: 'Address 1:' }).fill('sdfdsfd');
+  await page.getByRole('textbox', { name: 'Zip / postal code:' }).click();
+  await page.getByRole('textbox', { name: 'Zip / postal code:' }).fill('32432432');
+  await page.getByRole('textbox', { name: 'Phone number:' }).click();
+  await page.getByRole('textbox', { name: 'Phone number:' }).fill('324234342432');
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Confirm' }).click();
+  await page.getByText('Your order has been').click();
+}); */
